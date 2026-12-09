@@ -4,6 +4,14 @@
         <title>Spark</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Wed, 09 Dec 2026 08:44:04 -0800</pubDate>
+            <sparkle:version>264</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/SZoloth/spark-updates/releases/download/v264/Spark-264.zip" length="11975694" type="application/octet-stream" sparkle:edSignature="Hu1Ti7boMCAIld6AabR7illnkSTjvKBnmJF+VIa/HRLrCV4MZk9aEEEVg0M1OUeT97Qvp2kxhKuFNvBpQtucBA=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Wed, 09 Dec 2026 04:16:23 -0800</pubDate>
             <sparkle:version>263</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/SZoloth/spark-updates/releases/download/v262/Spark-262.zip" length="11928365" type="application/octet-stream" sparkle:edSignature="1EE0ZcCMNrS0cBU/tnOlFleXjfzIkHCX0loxEky7sHqj3MfLmg3STnqNEQY84ooBUprMnZcDAb4IYcnkvsAQBw=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Wed, 09 Dec 2026 02:05:26 -0800</pubDate>
-            <sparkle:version>261</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/SZoloth/spark-updates/releases/download/v261/Spark-261.zip" length="11928335" type="application/octet-stream" sparkle:edSignature="yS34Av04UJWhqwQrzWIwlna2QE38LAGiP5PLZ9y9X9+CiFBtLYrM/yA2D9VHNFr8uHK7g2EDkMU84v/7kI5JDQ=="/>
         </item>
     </channel>
 </rss>
