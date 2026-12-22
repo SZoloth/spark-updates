@@ -4,6 +4,14 @@
         <title>Spark</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Mon, 21 Dec 2026 18:20:06 -0800</pubDate>
+            <sparkle:version>301</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/SZoloth/spark-updates/releases/download/v301/Spark-301.zip" length="14777853" type="application/octet-stream" sparkle:edSignature="NXJjK3jvk6XzYIb0qpCWRXn+s4x3xSzEqom0tORQYaY22owhdP8dJyEu8PvcrKSErIzQHAurQe7LS9Mg8J3dDw=="/>
+        </item>
+        <item>
+            <title>0.1.0</title>
             <pubDate>Mon, 21 Dec 2026 09:14:23 -0800</pubDate>
             <sparkle:version>300</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/SZoloth/spark-updates/releases/download/v299/Spark-299.zip" length="14633409" type="application/octet-stream" sparkle:edSignature="4+6M2AUXsl8uJHe7zS6HsLnSZOCQ8HD9Nu/M9hojxDD83+S+Fvb+j6ypvHxGR8e+6XuIqBk0Qy5UNxBUFdiXAw=="/>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Mon, 21 Dec 2026 07:45:28 -0800</pubDate>
-            <sparkle:version>298</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/SZoloth/spark-updates/releases/download/v298/Spark-298.zip" length="14678184" type="application/octet-stream" sparkle:edSignature="4YjhLI1zpeila3U4X+x7pVoFXlAGmCtzkXTvsJYSU6aLBYL+xwWVCIl5/uA/YZVibn+G4CXnJYX9KrQ6+E+cDw=="/>
         </item>
     </channel>
 </rss>
